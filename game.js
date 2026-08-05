@@ -442,7 +442,7 @@ function endGame() {
 }
 
 function togglePause() {
-  if (gameOver) return;
+  if (gameOver || !startScreen.classList.contains('hidden')) return;
   paused = !paused;
   if (!paused) {
     pauseMenu.classList.add('hidden');
